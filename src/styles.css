@@ -1,0 +1,7 @@
+
+@import "tailwindcss";
+
+.myapp{
+    @apply text-red-700;
+  
+}
